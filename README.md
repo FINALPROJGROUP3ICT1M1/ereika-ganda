@@ -1,5 +1,4 @@
-# ereika-ganda
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
    <meta charset="UTF-8">
@@ -93,9 +92,4 @@
        </div>
    </main>
 
-   <!-- Bottom Characters Section -->
-   <div class="relative z-10 flex items-end justify-center gap-4 md:gap-16 mt-8 w-full max-w-4xl px-4 pb-8">
-       
-       <!-- Cat Character -->
-       <div class="flex flex-col items-center group cursor-pointer animate-float">
-           <div class="bg-white/80 backdrop-blur-sm px-4 py-2 rounded-2xl rounded-bl-none shadow-lg mb-2
+  
